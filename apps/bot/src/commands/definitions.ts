@@ -10,6 +10,11 @@ const targetUserOption = (option: SlashCommandUserOption) =>
 
 export const commandDefinitions = [
   new SlashCommandBuilder()
+    .setName("report-issue")
+    .setDescription(
+      "Open the form to report a PipHackLup bug or request a feature",
+    ),
+  new SlashCommandBuilder()
     .setName("ask")
     .setDescription(
       "Ask PipHackLup a staff-trained question about this hackathon",
