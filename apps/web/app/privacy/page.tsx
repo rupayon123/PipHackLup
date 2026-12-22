@@ -1,5 +1,6 @@
 import { AppShell } from "@/components/AppShell";
 import { PageHeader } from "@/components/PageHeader";
+import { reportIssueUrl } from "@/lib/support";
 
 export default function PrivacyPage() {
   return (
@@ -38,9 +39,9 @@ export default function PrivacyPage() {
         <h2>Retention and Removal</h2>
         <p className="small">
           Event data is retained until an organizer exports, deletes, or requests removal. To request data removal or report
-          a privacy concern, open an issue at
-          {" "}
-          <a href="https://github.com/rupayon123/PipHackLup">github.com/rupayon123/PipHackLup</a>.
+          a privacy concern, <a href={reportIssueUrl} referrerPolicy="no-referrer">submit a ticket</a>.
+          Your report and any name or screenshots you include go to the project owner's private inbox.
+          Keep sensitive details out of your report.
         </p>
       </section>
     </AppShell>
