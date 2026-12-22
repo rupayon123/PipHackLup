@@ -91,7 +91,10 @@ try {
           }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <script src="/mission-control.js" defer />
+      </body>
     </html>
   );
 }
