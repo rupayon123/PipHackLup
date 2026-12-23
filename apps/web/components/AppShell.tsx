@@ -90,7 +90,7 @@ export function AppShell({
           </a>
           <a href={reportIssueUrl} referrerPolicy="no-referrer">
             <Bug aria-hidden size={18} />
-            <span>Report an issue</span>
+            <span>Submit a ticket</span>
           </a>
         </nav>
       </aside>

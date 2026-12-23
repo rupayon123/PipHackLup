@@ -240,7 +240,7 @@ export default function HomePage() {
               referrerPolicy="no-referrer"
             >
               <Bug aria-hidden size={16} />
-              Report an issue
+              Submit a ticket
             </a>
           </div>
         </section>
