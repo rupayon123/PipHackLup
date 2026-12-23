@@ -2,6 +2,7 @@
 
 import {
   BarChart3,
+  Bug,
   ClipboardList,
   Download,
   FileText,
@@ -14,6 +15,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { reportIssueUrl } from "@/lib/support";
 
 type DashboardTheme = "light" | "dark";
 
@@ -85,6 +87,10 @@ export function AppShell({
           <a href="/api/export" title="Download CSV export">
             <Download aria-hidden size={18} />
             <span>Export</span>
+          </a>
+          <a href={reportIssueUrl} referrerPolicy="no-referrer">
+            <Bug aria-hidden size={18} />
+            <span>Submit a ticket</span>
           </a>
         </nav>
       </aside>

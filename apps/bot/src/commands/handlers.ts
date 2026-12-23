@@ -105,6 +105,22 @@ export async function handleChatInput(
   }
 
   switch (interaction.commandName) {
+    case "report-issue":
+      await interaction.reply({
+        content: "Report a bug or suggest an improvement for PipHackLup.",
+        components: [
+          new ActionRowBuilder<ButtonBuilder>().addComponents(
+            new ButtonBuilder()
+              .setStyle(ButtonStyle.Link)
+              .setLabel("Report an issue")
+              .setURL(
+                "https://rupayon-mission-control.rupayon123.chatgpt.site/report?project=piphacklup&source=discord",
+              ),
+          ),
+        ],
+        flags: MessageFlags.Ephemeral,
+      });
+      return;
     case "ask":
       await handleAsk(interaction);
       return;
