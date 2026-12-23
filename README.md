@@ -39,6 +39,14 @@ Brand assets live in `assets/`:
 - Add to Discord: https://discord.com/oauth2/authorize?client_id=1512918151313231983&scope=bot+applications.commands&permissions=1117094267958
 - Support and bugs: https://github.com/rupayon123/PipHackLup/issues
 
+## Website and dashboard screenshots
+
+The [public website](https://piphacklup.vercel.app/) introduces PipHackLup. The [demo dashboard](https://piphacklup.vercel.app/dashboard) shows how organizers can view queues, team formation, and moderation using sample data.
+
+![PipHackLup public homepage with the Discord invite and dashboard links](docs/screenshots/website.jpg)
+
+![PipHackLup test server dashboard with sample queue and team summaries](docs/screenshots/demo-dashboard.jpg)
+
 ## What It Does
 
 - Guided server setup with roles, channels, queues, moderation logs, and onboarding mode.
