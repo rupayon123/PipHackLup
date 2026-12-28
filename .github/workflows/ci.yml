@@ -7,13 +7,14 @@ on:
 
 jobs:
   test:
+    name: CI
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: pnpm/action-setup@v4
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
         with:
           version: 10.25.0
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: pnpm
@@ -24,5 +25,6 @@ jobs:
             echo "Potential secret-like token found. Remove it before pushing."
             exit 1
           fi
+      - run: pnpm build
       - run: pnpm check
       - run: pnpm test
