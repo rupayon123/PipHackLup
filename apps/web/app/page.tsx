@@ -1,6 +1,7 @@
 import {
   ArrowRight,
   Bot,
+  Bug,
   ClipboardCheck,
   Clock3,
   Github,
@@ -12,6 +13,7 @@ import {
   UserCheck,
   Users,
 } from "lucide-react";
+import { reportIssueUrl } from "@/lib/support";
 
 export default function HomePage() {
   const installUrl =
@@ -231,6 +233,14 @@ export default function HomePage() {
             >
               Public repo
               <Github aria-hidden size={18} />
+            </a>
+            <a
+              className="button"
+              href={reportIssueUrl}
+              referrerPolicy="no-referrer"
+            >
+              <Bug aria-hidden size={16} />
+              Submit a ticket
             </a>
           </div>
         </section>

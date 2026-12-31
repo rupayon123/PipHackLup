@@ -1,5 +1,6 @@
 import { AppShell } from "@/components/AppShell";
 import { PageHeader } from "@/components/PageHeader";
+import { reportIssueUrl } from "@/lib/support";
 
 export default function TermsPage() {
   return (
@@ -39,9 +40,8 @@ export default function TermsPage() {
       <section className="card" style={{ marginTop: 16 }}>
         <h2>Contact</h2>
         <p className="small">
-          For issues, feature requests, or removal requests, use the public GitHub repository at
-          {" "}
-          <a href="https://github.com/rupayon123/PipHackLup">github.com/rupayon123/PipHackLup</a>.
+          To report a problem, request a feature, or ask about data removal,{" "}
+          <a href={reportIssueUrl} referrerPolicy="no-referrer">submit a ticket</a>.
         </p>
       </section>
     </AppShell>

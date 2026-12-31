@@ -1,5 +1,6 @@
 import { AppShell } from "@/components/AppShell";
 import { PageHeader } from "@/components/PageHeader";
+import { reportIssueUrl } from "@/lib/support";
 
 export default function PrivacyPage() {
   return (
@@ -27,6 +28,19 @@ export default function PrivacyPage() {
       </section>
 
       <section className="card" style={{ marginTop: 16 }}>
+        <h2>Website Traffic</h2>
+        <p className="small">
+          To see how often people use this website and its support form, Rupayon’s Mission Control counts page loads and
+          ticket form opens. It keeps totals by website in five-minute intervals for 30 days. Loading a page again counts
+          as another load.
+        </p>
+        <p className="small">
+          These counters use no cookies or visitor IDs. They do not build profiles or include page URLs or form contents.
+          If your browser signals Global Privacy Control or Do Not Track, we skip both counts.
+        </p>
+      </section>
+
+      <section className="card" style={{ marginTop: 16 }}>
         <h2>Message Content</h2>
         <p className="small">
           PipHackLup is designed to work without Discord's Message Content intent for the first public release. Reports and
@@ -37,10 +51,10 @@ export default function PrivacyPage() {
       <section className="card" style={{ marginTop: 16 }}>
         <h2>Retention and Removal</h2>
         <p className="small">
-          Event data is retained until an organizer exports, deletes, or requests removal. To request data removal or report
-          a privacy concern, open an issue at
-          {" "}
-          <a href="https://github.com/rupayon123/PipHackLup">github.com/rupayon123/PipHackLup</a>.
+          Hackathon event data is retained until an organizer exports, deletes, or requests removal. To request data removal or report
+          a privacy concern, <a href={reportIssueUrl} referrerPolicy="no-referrer">submit a ticket</a>.
+          Your report, email address and any name or screenshots you include go to Rupayon’s private inbox.
+          Keep sensitive details out of your report.
         </p>
       </section>
     </AppShell>
